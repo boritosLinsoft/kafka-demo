@@ -1,0 +1,14 @@
+=== DÉBUT CONSOMMATION DR Sun Oct  5 20:20:12 EDT 2025 ===
+[2025-10-05 20:20:45] DR - topic1: [2025-10-06 00:20:45,104] ERROR Error processing message, terminating consumer process:  (kafka.tools.ConsoleConsumer$)
+[2025-10-05 20:20:45] DR - topic1: org.apache.kafka.common.errors.TimeoutException
+[2025-10-05 20:21:17] DR - topic2: [2025-10-06 00:21:17,243] ERROR Error processing message, terminating consumer process:  (kafka.tools.ConsoleConsumer$)
+[2025-10-05 20:21:17] DR - topic2: org.apache.kafka.common.errors.TimeoutException
+[2025-10-05 20:21:49] DR - topic3: [2025-10-06 00:21:49,149] ERROR Error processing message, terminating consumer process:  (kafka.tools.ConsoleConsumer$)
+[2025-10-05 20:21:49] DR - topic3: org.apache.kafka.common.errors.TimeoutException
+[2025-10-05 20:22:21] DR - topic4: [2025-10-06 00:22:21,238] ERROR Error processing message, terminating consumer process:  (kafka.tools.ConsoleConsumer$)
+[2025-10-05 20:22:21] DR - topic4: org.apache.kafka.common.errors.TimeoutException
+[2025-10-05 20:22:26] DR - topic5: Message-4 du 2025-10-05 19:48:01 pour topic5
+[2025-10-05 20:22:26] DR - topic5: Message-5 du 2025-10-05 19:48:04 pour topic5
+[2025-10-05 20:22:56] DR - topic5: [2025-10-06 00:22:56,589] ERROR Error processing message, terminating consumer process:  (kafka.tools.ConsoleConsumer$)
+[2025-10-05 20:22:56] DR - topic5: org.apache.kafka.common.errors.TimeoutException
+=== FIN CONSOMMATION DR Sun Oct  5 20:22:56 EDT 2025 ===

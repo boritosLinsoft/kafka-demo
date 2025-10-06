@@ -1,0 +1,12 @@
+=== DÉBUT CONSOMMATION PRIMAIRE Sun Oct  5 20:19:01 EDT 2025 ===
+[2025-10-05 20:19:07] PRIMAIRE - topic1: Message-3 du 2025-10-05 19:46:48 pour topic1
+[2025-10-05 20:19:07] PRIMAIRE - topic1: Message-4 du 2025-10-05 19:46:51 pour topic1
+[2025-10-05 20:19:12] PRIMAIRE - topic2: Message-4 du 2025-10-05 19:47:08 pour topic2
+[2025-10-05 20:19:12] PRIMAIRE - topic2: Message-5 du 2025-10-05 19:47:13 pour topic2
+[2025-10-05 20:19:18] PRIMAIRE - topic3: Message-2 du 2025-10-05 19:47:19 pour topic3
+[2025-10-05 20:19:18] PRIMAIRE - topic3: Message-5 du 2025-10-05 19:47:29 pour topic3
+[2025-10-05 20:19:23] PRIMAIRE - topic4: Message-5 du 2025-10-04 18:23:26 pour topic4
+[2025-10-05 20:19:23] PRIMAIRE - topic4: Message-3 du 2025-10-05 19:47:40 pour topic4
+[2025-10-05 20:19:28] PRIMAIRE - topic5: Message-1 du 2025-10-05 19:47:51 pour topic5
+[2025-10-05 20:19:28] PRIMAIRE - topic5: Message-5 du 2025-10-04 18:23:44 pour topic5
+=== FIN CONSOMMATION PRIMAIRE Sun Oct  5 20:19:29 EDT 2025 ===
